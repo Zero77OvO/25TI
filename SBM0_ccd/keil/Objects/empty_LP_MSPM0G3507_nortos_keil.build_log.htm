@@ -1,0 +1,134 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 Suyan, 1, LIC=Z3C6R-K750F-24MSS-LQJ4X-2YWSX-SCVUS
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.38.0.0
+Toolchain Path:  E:\Work\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.19
+Assembler:       Armasm.exe V6.19
+Linker/Locator:  ArmLink.exe V6.19
+Library Manager: ArmAr.exe V6.19
+Hex Converter:   FromElf.exe V6.19
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DARMCM1.DLL V1.19.6.0
+Target DLL:      CMSIS_AGDI.dll V1.33.15.0
+Dialog DLL:      TARMCM1.DLL V1.14.6.0
+ 
+<h2>Project:</h2>
+C:\Users\SuYan\Desktop\SBM0_ccd\keil\empty_LP_MSPM0G3507_nortos_keil.uvprojx
+Project File Date:  08/01/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.19', folder: 'E:\Work\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'empty_LP_MSPM0G3507_nortos_keil'
+motor/grey.c(1): warning: In file included from...
+./motor/my_common_headers.h(10): warning: In file included from...
+../../SBM0_ccd\board.h(12): warning: In file included from...
+../../SBM0_ccd/ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling grey.c...
+motor/encoder.c(1): warning: In file included from...
+../../SBM0_ccd\ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling encoder.c...
+../empty.c(1): warning: In file included from...
+../../SBM0_ccd/ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling empty.c...
+../ti_msp_dl_config.c(41): warning: In file included from...
+../../SBM0_ccd/ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling ti_msp_dl_config.c...
+motor/motor.c(1): warning: In file included from...
+./motor/my_common_headers.h(10): warning: In file included from...
+../../SBM0_ccd\board.h(12): warning: In file included from...
+../../SBM0_ccd/ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling motor.c...
+motor/my_app.c(11): warning: In file included from...
+../../SBM0_ccd\ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling my_app.c...
+../board.c(9): warning: In file included from...
+../../SBM0_ccd/board.h(12): warning: In file included from...
+../../SBM0_ccd/ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling board.c...
+motor/uart.c(11): warning: In file included from...
+../../SBM0_ccd\ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling uart.c...
+OLED/drv_oled.c(5): warning: In file included from...
+../../SBM0_ccd\ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling drv_oled.c...
+motor/key.c(1): warning: In file included from...
+./motor/my_common_headers.h(10): warning: In file included from...
+../../SBM0_ccd\board.h(12): warning: In file included from...
+../../SBM0_ccd/ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling key.c...
+motor/timer.c(11): warning: In file included from...
+../../SBM0_ccd\ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling timer.c...
+OLED/ssd1306.c(1): warning: In file included from...
+../../SBM0_ccd\ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling ssd1306.c...
+compiling vofa.c...
+assembling startup_mspm0g350x_uvision.s...
+compiling pid.c...
+motor/ccd.c(1): warning: In file included from...
+../../SBM0_ccd\ti_msp_dl_config.h(53): error: 'ti/devices/msp/msp.h' file not found
+#include <ti/devices/msp/msp.h>
+         ^~~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+compiling ccd.c...
+".\Objects\empty_LP_MSPM0G3507_nortos_keil.axf" - 13 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: TexasInstruments
+                https://software-dl.ti.com/msp430/esd/MSPM0-CMSIS/MSPM0G1X0X_G3X0X/latest/exports/TexasInstruments.MSPM0G1X0X_G3X0X_DFP.1.3.1.pack
+                TexasInstruments.MSPM0G1X0X_G3X0X_DFP.1.3.1
+                Device Family Pack for Texas Instruments MSPM0G1X0X_G3X0X Series
+
+<h2>Collection of Component include folders:</h2>
+
+<h2>Collection of Component Files used:</h2>
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

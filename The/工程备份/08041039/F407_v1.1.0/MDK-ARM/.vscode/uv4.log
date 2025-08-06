@@ -1,0 +1,11 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\Work\Keil_v5\ARM\ARMCC\Bin'
+Build target 'NNNNN'
+compiling uart.c...
+..\Core\my_code\uart.c(163): warning:  #223-D: function "abs" declared implicitly
+  						if(abs(x1)<500&&abs(y1)<500){
+..\Core\my_code\uart.c: 1 warning, 0 errors
+linking...
+Program Size: Code=30094 RO-data=722 RW-data=584 ZI-data=3360  
+FromELF: creating hex file...
+"NNNNN\NNNNN.axf" - 0 Error(s), 1 Warning(s).
+Build Time Elapsed:  00:00:02

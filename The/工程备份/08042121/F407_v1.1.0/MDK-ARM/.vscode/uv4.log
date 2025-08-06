@@ -1,0 +1,16 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\Work\Keil_v5\ARM\ARMCC\Bin'
+Build target 'NNNNN'
+compiling timer.c...
+..\Core\my_code\timer.c(146): warning:  #188-D: enumerated type mixed with another type
+  			currentEdge = newEdge;
+..\Core\my_code\timer.c(149): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  			comp_theta = (int)((calculatePTZAngularVelocity(y_m, x_m, currentEdge) * k_theta) / (float)(1.8/256.0) + 0.5);
+..\Core\my_code\timer.c: 2 warnings, 0 errors
+linking...
+NNNNN\NNNNN.axf: Error: L6218E: Undefined symbol currentEdge (referred from timer.o).
+Not enough information to list image symbols.
+Not enough information to list load addresses in the image map.
+Finished: 2 information, 0 warning and 1 error messages.
+"NNNNN\NNNNN.axf" - 1 Error(s), 2 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02

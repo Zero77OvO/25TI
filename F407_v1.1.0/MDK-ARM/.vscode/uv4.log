@@ -1,0 +1,49 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\Work\Keil_v5\ARM\ARMCC\Bin'
+Build target 'NNNNN'
+compiling Kalman.c...
+compiling topic.c...
+compiling main.c...
+../Core/Src/main.c(153): warning:  #177-D: variable "buffer"  was declared but never referenced
+    char buffer[50]; // 确保缓冲区足够大
+../Core/Src/main.c: 1 warning, 0 errors
+compiling menu.c...
+compiling uart.c...
+compiling key.c...
+compiling timer.c...
+..\Core\my_code\timer.c(108): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+        comp_theta = (int)((aaa * k_theta) / (float)(1.8 / 256.0) + 0.5);
+..\Core\my_code\timer.c(115): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+        comp_theta = (int)((aaa * k_theta) / (float)(1.8 / 256.0) + 0.5);
+..\Core\my_code\timer.c(122): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+        comp_theta = (int)((aaa * k_theta) / (float)(1.8 / 256.0) + 0.5);
+..\Core\my_code\timer.c(129): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+        comp_theta = (int)((aaa * k_theta) / (float)(1.8 / 256.0) + 0.5);
+..\Core\my_code\timer.c: 4 warnings, 0 errors
+compiling Delay.c...
+compiling my_app.c...
+..\Core\my_code\my_app.c(163): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      return (int)((delta_yaw * k_mpu) / (float)(1.8 / 256.0) + 0.5);
+..\Core\my_code\my_app.c: 1 warning, 0 errors
+compiling moto.c...
+..\Core\my_code\moto.c(326): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		x *= 0.014522; //脉冲换算厘米�?
+..\Core\my_code\moto.c(329): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      theta = atan((L + x) / L);
+..\Core\my_code\moto.c(336): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      float rotation_radius = sqrt(L * L + (L + x) * (L + x));
+..\Core\my_code\moto.c(336): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      float rotation_radius = sqrt(L * L + (L + x) * (L + x));
+..\Core\my_code\moto.c(352): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	float y_1 = 1.5 - y;
+..\Core\my_code\moto.c(360): warning:  #111-D: statement is unreachable
+  	if(BOTTOM_EDGE)
+..\Core\my_code\moto.c(362): warning:  #111-D: statement is unreachable
+  	if(RIGHT_EDGE)
+..\Core\my_code\moto.c(364): warning:  #111-D: statement is unreachable
+  	if(RIGHT_EDGE)
+..\Core\my_code\moto.c: 8 warnings, 0 errors
+linking...
+Program Size: Code=29394 RO-data=702 RW-data=628 ZI-data=3340  
+FromELF: creating hex file...
+"NNNNN\NNNNN.axf" - 0 Error(s), 14 Warning(s).
+Build Time Elapsed:  00:00:04

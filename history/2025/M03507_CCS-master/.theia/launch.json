@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CCS Debug",
+            "type": "ccs-debug",
+            "request": "launch"
+        },
+        {
+            "name": "CCS Debug (1)",
+            "type": "ccs-debug",
+            "request": "launch"
+        },
+        {
+            "name": "CCS Debug (2)",
+            "type": "ccs-debug",
+            "request": "launch"
+        },
+        {
+            "name": "empty_LP_MSPM0G3507_nortos_ticlang",
+            "type": "ccs-debug",
+            "request": "launch",
+            "project": "empty_LP_MSPM0G3507_nortos_ticlang"
+        }
+    ]
+}

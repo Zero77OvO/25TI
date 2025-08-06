@@ -1,0 +1,82 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¶ÃVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 Suyan, 1, LIC=Z3C6R-K750F-24MSS-LQJ4X-2YWSX-SCVUS
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Professional  Version: 5.38.0.0
+Toolchain Path:  E:\Work\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.1.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\SuYan\Desktop\F407_v1.1.0\MDK-ARM\NNNNN.uvprojx
+Project File Date:  08/04/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'E:\Work\Keil_v5\ARM\ARMCC\Bin'
+Build target 'NNNNN'
+compiling moto.c...
+..\Core\my_code\moto.c(54): warning:  #177-D: variable "dir_x"  was declared but never referenced
+   if (choice_topic == 3){		int dir_x = (target_x > 0) ? 1 : 0;
+..\Core\my_code\moto.c(55): warning:  #177-D: variable "dir_y"  was declared but never referenced
+  		int dir_y = (target_y > 0) ? 0 : 1;}
+..\Core\my_code\moto.c(328): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  		x *= 0.014522; //ËÑâÂÜ≤Êç¢ÁÆóÂéòÁ±≥Êï?
+..\Core\my_code\moto.c(331): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      theta = atan((L + x) / L);
+..\Core\my_code\moto.c(338): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      float rotation_radius = sqrt(L * L + (L + x) * (L + x));
+..\Core\my_code\moto.c(338): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+      float rotation_radius = sqrt(L * L + (L + x) * (L + x));
+..\Core\my_code\moto.c(354): warning:  #1035-D: single-precision operand implicitly converted to double-precision
+  	float y_1 = 1.5 - y;
+..\Core\my_code\moto.c(362): warning:  #111-D: statement is unreachable
+  	if(BOTTOM_EDGE)
+..\Core\my_code\moto.c(364): warning:  #111-D: statement is unreachable
+  	if(RIGHT_EDGE)
+..\Core\my_code\moto.c(366): warning:  #111-D: statement is unreachable
+  	if(RIGHT_EDGE)
+..\Core\my_code\moto.c: 10 warnings, 0 errors
+linking...
+Program Size: Code=31366 RO-data=5242 RW-data=688 ZI-data=83344  
+FromELF: creating hex file...
+"NNNNN\NNNNN.axf" - 0 Error(s), 10 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM.CMSIS.5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.STM32F4xx_DFP.2.16.0.pack
+                Keil.STM32F4xx_DFP.2.16.0
+                STMicroelectronics STM32F4 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_NNNNN
+  E:/Work/Keil_v5/ARM/Pack/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+  E:/Work/Keil_v5/ARM/Pack/Keil/STM32F4xx_DFP/2.16.0/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.6.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

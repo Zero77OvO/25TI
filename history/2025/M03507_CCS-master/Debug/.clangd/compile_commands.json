@@ -1,0 +1,62 @@
+[
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug/ti_msp_dl_config.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/drv_oled.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/encoder.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/motor.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/my_app.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/pid.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/ssd1306.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/timer.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/uart.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/vofa.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/empty.c"
+   },
+   {
+      "directory" : "C:/Users/SuYan/Desktop/M03507_CCS-master/Debug",
+      "command"   : "clang++ -D__MSPM0G3507__ -I\"C:/Users/SuYan/Desktop/M03507_CCS-master\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/MPU6050\" -I\"C:/Users/SuYan/Desktop/M03507_CCS-master/Debug\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source/third_party/CMSIS/Core/Include\" -I\"E:/Work/TI/ccs/mspm0_sdk_2_01_00_03/source\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/armv7em-ti-none-eabihf/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c++/v1\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/lib/clang/15.0.7/include\" -isystem\"E:/Work/TI/ccs/ccs/tools/compiler/ti-cgt-armllvm_3.2.2.LTS/include/c\"",
+      "file"      : "C:/Users/SuYan/Desktop/M03507_CCS-master/MyCode/board.c"
+   }
+]

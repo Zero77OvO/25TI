@@ -1,0 +1,12 @@
+id: z
+name: aim_servo_track
+version: 1.1.0
+author: 张
+icon: app.png
+desc: 云台目标追踪
+files:
+  - app.png
+  - app.yaml
+  - main.py
+  - servo_test.py
+  - servo.py

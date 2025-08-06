@@ -1,0 +1,192 @@
+ 核心技术实现
+1. 目标检测模块
+采用轻量化YOLOv5模型进行A4纸黑框检测，快速定位A4纸在图像中的位置，实现了二维云台小车在行驶过程中的识别，极大程度上减小了使用传统视觉进行识别带来的误差。
+
+
+
+ ---------ai识别部分代码----------
+
+# 执行目标检测并获取结果列表
+detections = detector.detect(processed_img, conf_th=0.5, iou_th=0.45)
+
+# 初始化最大面积检测结果的索引
+primary_idx = -1
+max_area = 0
+
+# 遍历检测结果寻找最大面积目标
+for idx, detection in enumerate(detections):
+    current_area = detection.width * detection.height
+    if current_area > max_area:
+        max_area = current_area
+        primary_idx = idx
+
+# 处理主要检测目标
+if primary_idx >= 0:
+    main_target = detections[primary_idx]
+    
+    # 计算带缓冲的裁剪区域
+    crop_width = main_target.width + 2 * margin_padding
+    crop_height = main_target.height + 2 * margin_padding
+    
+    # 确保裁剪尺寸为偶数
+    crop_width += crop_width % 2
+    crop_height += crop_height % 2
+    
+    # 计算裁剪起点坐标（考虑图像边界）
+    start_x = max(0, main_target.x - margin_padding)
+    start_y = max(0, main_target.y - margin_padding)
+    
+    # 调整裁剪尺寸防止越界
+    crop_width = min(crop_width, processed_img.width - start_x)
+    crop_height = min(crop_height, processed_img.height - start_y)
+    
+    # 执行图像裁剪
+    target_roi = processed_img.crop(start_x, start_y, crop_width, crop_height)
+    
+    # 计算原始图像坐标映射
+    scale_factors = (source_img.width/processed_img.width, 
+                    source_img.height/processed_img.height)
+    
+    original_coords = [
+        int(main_target.x * scale_factors[0]),
+        int(main_target.y * scale_factors[1]),
+        int(main_target.width * scale_factors[0]),
+        int(crop_height * scale_factors[0])
+    ]
+
+ ---------ai识别部分代码----------
+
+
+
+
+
+几何校正模块
+在识别到A4纸之后，在图像上将其裁切，在此基础上进行传统视觉识别，利用OPENCV 库函数，进行几何校正，将图像灰度化，二值化，找出矩阵边框，从而根据边框计算出矩形的中心点，再通过usart与F4单片机通信，将坐标传输给二维云台实现闭环打靶。
+
+------传统视觉---------
+
+# 转换图像格式并进行预处理
+img_cv = convert_to_cvformat(source_img)  # RGB转OpenCV格式
+gray_img = rgb_to_grayscale(img_cv)       # 灰度化处理
+
+# 图像增强处理
+blurred = apply_gaussian_blur(gray_img, kernel_size=5)  # 高斯模糊去噪
+_, binary_img = apply_otsu_threshold(blurred)           # 大津法二值化
+inverted_binary = invert_binary(binary_img)             # 反色处理
+
+# 轮廓检测与分析
+contours = find_external_contours(inverted_binary)
+
+if contours:
+    # 提取最大面积轮廓
+    main_contour = get_largest_contour(contours)
+    
+    # 几何特征分析
+    epsilon = 0.03 * calculate_contour_perimeter(main_contour)
+    polygon = approximate_polygon(main_contour, epsilon)
+    convex_hull = calculate_convex_hull(polygon)
+    
+    # 四边形验证
+    if is_quadrilateral(polygon):
+        # 绘制检测结果
+        draw_polygon_outline(img_cv, convex_hull, color=GREEN, thickness=2)
+        mark_corners(img_cv, convex_hull, radius=5, color=RED)
+        
+        # 计算中心点
+        if len(convex_hull) == 4:  # 标准矩形情况
+            corners = reshape_points(convex_hull)
+            center = calculate_diagonal_intersection(corners)
+        else:  # 一般凸包情况
+            points = reshape_points(convex_hull)
+            center = calculate_centroid(points)
+        
+        # 通信与可视化 
+        send_coordinates_via_USART(center.x, center.y, mode=1)
+        draw_center_marker(img_cv, center, size=3, color=PINK)
+
+
+------传统视觉---------
+
+圆心定位模块
+
+(1) 标准图像坐标系建立
+在检测到A4纸的四个角点后，系统通过透视变换（Perspective Transform）将倾斜的A4纸矫正为标准矩形，建立标准图像坐标系。
+dst = np.array([[0, 0], [maxWidth-1, 0], [maxWidth-1, maxHeight-1], [0, maxHeight-1]], dtype="float32")
+M = cv2.getPerspectiveTransform(rect, dst)  # 计算透视变换矩阵
+M_inv = np.linalg.inv(M)  # 计算逆变换矩阵，用于坐标回映射
+
+实际圆心检测
+使用霍夫圆变换（Hough Circle Transform）精确定位UV标记的实际圆心，通过cv自带的霍夫变换，进行图像处理即可得到一个假想圆 
+
+
+
+由于云台控制需要基于原始图像坐标系，系统需将标准坐标系下的圆心和圆环点映射回原始图像
+
+
+
+
+---------圆---------
+
+if circle_spacing > 0:  # 确认存在有效的圆环间距
+    # 初始化理论中心点（A4纸中心）
+    theoretical_center = [standard_img.width // 2, standard_img.height // 2]
+    detected_center = None
+    
+    # 精确圆心检测模式
+    if enable_circle_detection:
+
+        # ROI区域提取
+        gray_img = convert_to_grayscale(standard_img_cv)
+        roi_size = int(circle_spacing * 3)  # 以3倍间距作为检测区域
+        roi_area = [
+            theoretical_center[0] - roi_size//2,  # x
+            theoretical_center[1] - roi_size//2,  # y 
+            roi_size,  # width
+            roi_size   # height
+        ]
+        
+        # 提取ROI区域
+        roi_img = get_roi(gray_img, roi_area)
+        
+        if DEBUG_MODE:
+            display_roi_preview(roi_img)
+
+        # 霍夫圆检测
+        detected_circles = hough_circle_detection(
+            roi_img,
+            dp=1.2,
+            min_dist=roi_size//2,
+            param1=100,  # 边缘检测阈值
+            param2=20,   # 圆心累加器阈值
+            min_radius=roi_size//4,
+            max_radius=roi_size//2
+        )
+
+
+        # 处理检测结果
+        if detected_circles is not None:
+            # 转换并筛选最佳圆
+            circles = process_circle_results(detected_circles)
+            best_circle = select_primary_circle(circles)
+            
+            # 坐标转换到原图空间
+            detected_center = (
+                best_circle[0] + roi_area[0],  # x
+                best_circle[1] + roi_area[1]   # y
+            )
+            measured_radius = best_circle[2]
+            
+
+        # 更新中心点和间距
+        if detected_center:
+            theoretical_center = detected_center
+            circle_spacing = measured_radius
+            
+
+
+
+
+
+
+
+	
