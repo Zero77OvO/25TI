@@ -1,0 +1,9 @@
+id: ads13
+name: '1231'
+version: 1.0.0
+author: '213'
+icon: app.png
+desc: '132'
+files:
+  - main.py
+  - Usart.py

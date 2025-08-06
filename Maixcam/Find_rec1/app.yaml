@@ -1,0 +1,11 @@
+id: a123
+name: '123'
+version: 1.1.0
+author: '123'
+icon: app.png
+desc: '123'
+files:
+  - main.py
+  - targer.md
+  - UI.py
+  - Usart.py
